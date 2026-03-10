@@ -44,6 +44,6 @@ Data: yFinance (Price History)
 
 📦 Installation
 
-git clone [https://github.com/yourusername/NewsQuant.git](https://github.com/Reemostat/NewsQuant.git)
+git clone [https://github.com/yourusername/NewsQuant.git](https://github.com/yourusername/NEWSQUANT.git)
 pip install -r requirements.txt
 streamlit run app.py
